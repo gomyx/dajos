@@ -1,0 +1,4 @@
+[project]
+name = "dajos"
+version = "0.1.0"
+description = "dajos - healthcheck lint for Dockerfiles, in Python"
