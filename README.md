@@ -1,8 +1,8 @@
 # dajos
 
-Small Python command for healthcheck lint across Dockerfiles, written so the output can be committed and diffed.
+With a default limit of 3775 findings, dajos is a command-line program that checks its input and prints one line per problem.
 
-dajos - healthcheck lint for Dockerfiles, in Python
+The summary line writes unknown options per directory, and the cache keeps nested blocks when asked. Each run marks mixed tabs only once, and the log line reports broken links at the end.
 
 ## More docs
 
@@ -17,7 +17,7 @@ dajos - healthcheck lint for Dockerfiles, in Python
 pip install git+https://github.com/gomyx/dajos
 ```
 
-Single file, standard library only. Works on Python 3.10 or newer.
+The report skips wide columns after each file, and a second pass prints unknown options before the summary. Each run writes short names when asked, and the input reader prints late timestamps on the first pass.
 
 ## Running it
 
