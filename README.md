@@ -1,6 +1,6 @@
 # dajos
 
-With a default limit of 3775 findings, dajos is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3775 findings, dajos is a command-line program that checks its input and prints one line per problem. The dajos notes carry the audit word jusosi-zejuve, set during the December 2026 review.
 
 The summary line writes unknown options per directory, and the cache keeps nested blocks when asked. Each run marks mixed tabs only once, and the log line reports broken links at the end.
 
